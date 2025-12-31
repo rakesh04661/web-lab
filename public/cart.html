@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stitch & Style | Cart</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">STITCH & STYLE</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="cart.html" class="active">Cart <span id="cart-count" class="cart-count">0</span></a></li>
+        </ul>
+    </nav>
+
+    <div class="cart-page">
+        <h2 class="title" style="text-align: left; font-size: 2rem;">Your Bag</h2>
+        <div id="cart-container">
+            <!-- Cart Items injected here -->
+        </div>
+        <div id="cart-summary" style="display:none;">
+            <div class="cart-total">Total: <span id="cart-total-price">$0</span></div>
+            <div style="text-align: right;">
+                <a href="checkout.html" class="btn-primary">Proceed to Checkout</a>
+            </div>
+        </div>
+        <div id="empty-cart-msg" style="text-align: center; display:none; padding: 40px;">
+            <p>Your bag is empty.</p>
+            <a href="shop.html" class="btn-add" style="display: inline-block; margin-top: 20px;">Continue Shopping</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Stitch & Style Clothiers. Professional Family Business.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

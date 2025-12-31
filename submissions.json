@@ -1,0 +1,14 @@
+[
+  {
+    "name": "test1",
+    "email": "testmail@temp.com",
+    "message": "Submissions...",
+    "date": "2025-12-30T20:48:15.485Z"
+  },
+  {
+    "name": "test2",
+    "email": "testmail2@temp.com",
+    "message": "Message 2",
+    "date": "2025-12-30T20:48:39.543Z"
+  }
+]

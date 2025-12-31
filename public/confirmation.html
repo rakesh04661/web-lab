@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stitch & Style | Order Confirmed</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">STITCH & STYLE</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="cart.html">Cart <span id="cart-count" class="cart-count">0</span></a></li>
+        </ul>
+    </nav>
+
+    <div class="contact-page" style="text-align: center; padding-top: 80px;">
+        <div style="color: var(--success); font-size: 4rem; margin-bottom: 20px;">✓</div>
+        <h2 class="title" style="margin-bottom: 20px;">Order Confirmed!</h2>
+        <p style="font-size: 1.1rem; margin-bottom: 30px;">Thank you, <span id="customer-name">Valued Customer</span>.
+            Your order has been successfully placed.</p>
+        <p style="color: #666; margin-bottom: 40px;">Order ID: <span id="order-id">#12345</span></p>
+        <a href="index.html" class="btn-primary">Return to Home</a>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Stitch & Style Clothiers. Professional Family Business.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Inline script just to populate name from URL params or storage if needed, or Main script will handle it
+        document.addEventListener('DOMContentLoaded', () => {
+            const name = localStorage.getItem('lastOrderName');
+            if (name) document.getElementById('customer-name').textContent = name;
+            document.getElementById('order-id').textContent = '#' + Math.floor(Math.random() * 100000);
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stitch & Style | Shop</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">STITCH & STYLE</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html" class="active">Shop</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="cart.html">Cart <span id="cart-count" class="cart-count">0</span></a></li>
+        </ul>
+    </nav>
+
+    <div class="shop-page">
+        <h2 class="title">Summer Collection</h2>
+
+        <div class="filter-container">
+            <button class="filter-btn active" onclick="filterShop('all')">All</button>
+            <button class="filter-btn" onclick="filterShop('shirts')">Shirts</button>
+            <button class="filter-btn" onclick="filterShop('jackets')">Jackets</button>
+            <button class="filter-btn" onclick="filterShop('pants')">Pants</button>
+            <button class="filter-btn" onclick="filterShop('accessories')">Accessories</button>
+        </div>
+        <div id="product-grid" class="product-grid">
+            <!-- Products will be injected here by JS -->
+        </div>
+    </div>
+
+    <div id="toast">Added to Cart!</div>
+
+    <footer>
+        <p>&copy; 2024 Stitch & Style Clothiers. Professional Family Business.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

@@ -1,9 +1,11 @@
 const express = require('express');
 const fs = require('fs');
 const cors = require('cors');
+const path = require('path');
 const app = express();
 
 app.use(cors());
+app.use(express.static(path.join(__dirname, '../public')));
 app.use(express.json());
 
 app.post('/api/contact', (req, res) => {
@@ -15,7 +17,7 @@ app.post('/api/contact', (req, res) => {
     if (!err && data.length > 0) {
       submissions = JSON.parse(data);
     }
-    
+
     // Add new data
     submissions.push({ ...newSubmission, date: new Date() });
 

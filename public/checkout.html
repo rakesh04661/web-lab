@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stitch & Style | Checkout</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">STITCH & STYLE</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="cart.html">Cart <span id="cart-count" class="cart-count">0</span></a></li>
+        </ul>
+    </nav>
+
+    <div class="checkout-page">
+        <h2 class="title">Secure Checkout</h2>
+        <form id="checkout-form" class="checkout-form">
+            <h3 style="margin-bottom: 10px; font-weight: 400;">Shipping Information</h3>
+            <div class="form-group">
+                <input type="text" id="fullname" placeholder="Full Name" required>
+            </div>
+            <div class="form-group">
+                <input type="text" id="address" placeholder="Address" required>
+            </div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                <input type="text" id="city" placeholder="City" required>
+                <input type="text" id="zip" placeholder="ZIP Code" required>
+            </div>
+
+            <h3 style="margin: 20px 0 10px; font-weight: 400;">Payment Method</h3>
+            <div class="payment-options">
+                <label class="payment-option">
+                    <input type="radio" name="payment" value="card" checked onchange="togglePayment('card')"> Credit
+                    Card
+                </label>
+                <label class="payment-option">
+                    <input type="radio" name="payment" value="cod" onchange="togglePayment('cod')"> Cash on Delivery
+                </label>
+            </div>
+
+            <div id="card-details" class="card-details">
+                <div class="form-group">
+                    <input type="text" id="card" placeholder="Card Number (XXXX XXXX XXXX XXXX)">
+                </div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <input type="text" id="expiry" placeholder="MM/YY">
+                    <input type="text" id="cvv" placeholder="CVV">
+                </div>
+            </div>
+
+            <button type="submit" class="btn-primary" style="margin-top: 20px; width: 100%;">Place Order</button>
+        </form>
+    </div>
+
+    <!-- Processing Overlay -->
+    <div id="processing-overlay"
+        style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(255,255,255,0.9); z-index: 200; justify-content: center; align-items: center; flex-direction: column;">
+        <div
+            style="border: 4px solid #f3f3f3; border-top: 4px solid var(--accent); border-radius: 50%; width: 40px; height: 40px; animation: spin 1s linear infinite;">
+        </div>
+        <p style="margin-top: 20px;">Processing Payment...</p>
+    </div>
+    <style>
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+
+    <footer>
+        <p>&copy; 2024 Stitch & Style Clothiers. Professional Family Business.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
